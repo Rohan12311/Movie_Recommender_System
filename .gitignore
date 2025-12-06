@@ -1,0 +1,7 @@
+*.pkl
+*.csv
+*.h5
+*.venv
+*.idea
+dataset/
+models/
